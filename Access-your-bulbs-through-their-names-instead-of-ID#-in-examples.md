@@ -1,5 +1,3 @@
-## Access your bulbs through their names
-
 This is an example provided by [@Lakitna](https://github.com/Lakitna) on how to access the bulbs through their names rather than device ID#.
 
 ```(Python)
