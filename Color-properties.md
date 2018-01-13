@@ -1,4 +1,4 @@
-Contributor @Lakitna have made these discoveries around color properties.
+Contributor [@Lakitna](https://github.com/Lakitna) have made these discoveries around color properties.
 
 **Color temperature**
 Range: `(250, 454)`
